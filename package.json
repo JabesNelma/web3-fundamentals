@@ -1,0 +1,20 @@
+{
+  "name": "web3-belajar-dasar",
+  "version": "1.0.0",
+  "description": "Web3 learning project by Jabes Nelma",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "web3",
+    "blockchain",
+    "learning"
+  ],
+  "author": "Jabes Nelma",
+  "license": "MIT",
+  "devDependencies": {
+    "hardhat": "^3.1.8"
+  }
+}
